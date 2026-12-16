@@ -60,7 +60,7 @@ text, tspan {white-space: pre;}
 <text x="435" y="34" fill="#c9d1d9" font-size="15px">
 <tspan x="435" y="34"><tspan>diego@burbano</tspan><tspan> -————————————————————————————————————————-—-</tspan></tspan>
 <tspan x="435" y="55"><tspan class="cc">. </tspan><tspan class="key">OS</tspan><tspan>:</tspan><tspan class="cc"> ............................. </tspan><tspan class="value">macOS 14, iOS, Android</tspan></tspan>
-<tspan x="435" y="76"><tspan class="cc">. </tspan><tspan class="key">Host</tspan><tspan>:</tspan><tspan class="cc"> .............................. </tspan><tspan class="value">SILOG ZF, Kavy Corp</tspan></tspan>
+<tspan x="435" y="76"><tspan class="cc">. </tspan><tspan class="key">Host</tspan><tspan>:</tspan><tspan class="cc"> ........................................ </tspan><tspan class="value">Kavy Corp</tspan></tspan>
 <tspan x="435" y="97"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan><tspan>:</tspan><tspan class="cc"> ............... </tspan><tspan class="value">Electronic &amp; Multimedia Engineer</tspan></tspan>
 <tspan x="435" y="118"><tspan class="cc">. </tspan><tspan class="key">IDE</tspan><tspan>:</tspan><tspan class="cc"> ........................ </tspan><tspan class="value">Cursor, Claude Code, Xcode</tspan></tspan>
 <tspan x="435" y="139"><tspan class="cc">. </tspan></tspan>

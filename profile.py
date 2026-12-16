@@ -8,7 +8,7 @@ W = 58
 
 info = [
     ("OS", "macOS 14, iOS, Android"),
-    ("Host", "SILOG ZF, Kavy Corp"),
+    ("Host", "Kavy Corp"),
     ("Kernel", "Electronic & Multimedia Engineer"),
     ("IDE", "Cursor, Claude Code, Xcode"),
     None,
